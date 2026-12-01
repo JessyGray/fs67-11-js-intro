@@ -31,23 +31,23 @@ x = 5 * '2';
 console.log(x);
 x = 5 + 'true';
 console.log(x);
+x = 5 + true;
+console.log(x);
 x = true == 1;
 console.log(x);
 x = true === 1;
 console.log(x);
 x = '5';
-
 switch (x) {
     case 5:
-        console.log('rəqəm 5');
+        console.log(`number: ${x}`);
         break;
     case '5':
-        console.log('yazı 5');
+        console.log(`string: ${x}`);
         break;
     default:
-        console.log('heç biri deyil');
+        console.log(`Not a five`);
 }
-
 let age = 27;
 // let vol;
 // if (age >= 18) {
@@ -64,15 +64,17 @@ console.log(x);
 let res = ++x;
 console.log(x);
 console.log(res);
-console.log('=== loop ===')
-for (let i = 1; i <= 5; i++) { console.log(i); }
-console.log('=========')
+console.log('=== loop ===');
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+console.log('==========');
 console.log(typeof res);
-res=false;
+res = false;
 console.log(typeof res);
-res='5';
+res = '5';
 console.log(typeof res);
-res=undefined;
+res = undefined;
 console.log(typeof res);
-res=null;
+res = null;
 console.log(typeof res);
